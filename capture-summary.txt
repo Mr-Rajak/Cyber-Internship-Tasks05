@@ -1,0 +1,44 @@
+==========================================================================================================================================================
+                                                    NETWORK PROTOCOL SUMMARY
+==========================================================================================================================================================
+
+Captured Using: Wireshark
+Capture File: task5_capture.pcap
+Date: 2025-09-29
+Duration: ~1 minute
+
+--------------------------------------------------------------------------------------------------------------------------------
+Protocols Identified
+--------------------------------------------------------------------------------------------------------------------------------
+1. HTTP (HyperText Transfer Protocol)
+   - Used for communication between web browsers and web servers.
+   - Observed while visiting multiple websites.
+   - Operates at the Application Layer.
+
+2. DNS (Domain Name System)
+   - Translates human-readable domain names (like google.com) into IP addresses.
+   - Observed multiple DNS queries and responses.
+   - Operates at the Application Layer.
+
+3. TCP (Transmission Control Protocol)
+   - Handles reliable data transfer between devices.
+   - Provides connection establishment (SYN, ACK) and packet reassembly.
+   - Operates at the Transport Layer.
+
+4. ARP (Address Resolution Protocol)
+   - Maps IP addresses to MAC addresses on the local network.
+   - Observed ARP request/reply packets for local network discovery.
+
+5. TLSv1.3 (Transport Layer Security)
+   - Provides encryption for secure HTTPS communication.
+   - Ensures data confidentiality and integrity during web sessions.
+
+--------------------------------------------------------------------------------------------------------------------------------
+General Observations
+--------------------------------------------------------------------------------------------------------------------------------
+- The captured packets represent normal daily network activity.
+- Most HTTP traffic was redirected to HTTPS using TLS.
+- DNS lookups preceded most web connections.
+- ARP packets showed device communication within the same local network.
+
+--------------------------------------------------------------------------------------------------------------------------------
