@@ -1,0 +1,63 @@
+==========================================================================================================================================================
+                                               Wireshark Network Capture and Analysis Report
+==========================================================================================================================================================
+
+Analyst: Aman Rajak
+Date: 2025-09-29
+Task: Capture and Analyze Network Traffic
+Tool Used: Wireshark v4.x
+
+--------------------------------------------------------------------------------------------------------------------------------
+SUMMARY
+--------------------------------------------------------------------------------------------------------------------------------
+This exercise involved capturing live network traffic using Wireshark to identify
+common internet protocols. The goal was to understand how data moves across different
+layers of the OSI model.
+
+--------------------------------------------------------------------------------------------------------------------------------
+CAPTURE ENVIRONMENT
+--------------------------------------------------------------------------------------------------------------------------------
+- Network Interface: Wi-Fi
+- Operating System: Windows 10
+- Duration: ~1 minute
+- Actions performed:
+    * Opened multiple websites
+    * Executed ping google.com command
+    * Captured various types of packets
+
+--------------------------------------------------------------------------------------------------------------------------------
+KEY FINDINGS
+--------------------------------------------------------------------------------------------------------------------------------
+Protocol | Function
+---------|-------------------------------------------------------------------
+HTTP     | Handles web page requests and responses.
+DNS      | Resolves domain names to IP addresses.
+TCP      | Provides reliable communication between hosts.
+ARP      | Links IP addresses to hardware (MAC) addresses.
+TLSv1.3  | Encrypts web sessions (used for HTTPS sites).
+
+--------------------------------------------------------------------------------------------------------------------------------
+OBSERVATIONS
+--------------------------------------------------------------------------------------------------------------------------------
+- DNS requests occurred before web connections were established.
+- HTTP requests automatically redirected to secure HTTPS via TLS.
+- TCP handshake (SYN, SYN-ACK, ACK) observed during connection setup.
+- ARP resolved IP-to-MAC mappings within local subnet.
+
+--------------------------------------------------------------------------------------------------------------------------------
+LEARNING OUTCOME
+--------------------------------------------------------------------------------------------------------------------------------
+This task demonstrates how Wireshark helps visualize network activity and analyze
+communication at multiple OSI layers. Understanding these packets improves both
+network troubleshooting and security awareness.
+
+--------------------------------------------------------------------------------------------------------------------------------
+CONCLUSION
+--------------------------------------------------------------------------------------------------------------------------------
+Wireshark successfully captured live traffic, showing how protocols interact in
+real-time. The analysis confirmed proper DNS resolution, TCP handshakes, and secure
+TLS sessions, validating the correct operation of the local network.
+
+All capture files and summaries are stored locally with this documentation.
+
+==========================================================================================================================================================
